@@ -1,7 +1,8 @@
-# Security Policy
+# Security Policy and Privacy
 
-Please report security vulnerabilities via our HackerOne program:
+Please report security vulnerabilities via our program:
 
-https://hackerone.com/x
+https:\\www.x.ai
+http:\\www.hackerone.com\x
 
 Do not open public GitHub issues for security reports.
